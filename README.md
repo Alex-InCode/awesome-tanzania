@@ -1,2 +1,17 @@
-# awesome-tanzania
-A curated list of technology resources, communities, startups, events and opportunities in Tanzania.
+# 🇹🇿 Awesome Tanzania Tech
+
+## 📚 Learning Resources
+
+## 👥 Communities
+
+## 🚀 Startups
+
+## 💼 Jobs
+
+## 🏢 Innovation Hubs
+
+## 📅 Events
+
+## 🛠 Open Source Projects
+
+## 🏛 Digital Government Services
