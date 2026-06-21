@@ -1,17 +1,17 @@
 # 🇹🇿 Awesome Tanzania Tech
 
-## 📚 Learning Resources
+##  Learning Resources
 
-## 👥 Communities
+##  Communities
 
-## 🚀 Startups
+## Startups
 
-## 💼 Jobs
+## Jobs
 
-## 🏢 Innovation Hubs
+##  Innovation Hubs
 
-## 📅 Events
+##  Events
 
-## 🛠 Open Source Projects
+## Open Source Projects
 
-## 🏛 Digital Government Services
+##  Digital Government Services
