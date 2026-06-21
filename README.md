@@ -168,7 +168,40 @@ A technology business incubator helping startups grow and develop their ideas.
 * Stay updated with technology trends
 
 
-## Startups
+## 🔗 Startups
+
+### Sahara Ventures
+Website: https://saharaventures.com
+
+Supports startups, founders, and innovators across Tanzania.
+
+**Features:**
+- Mentorship
+- Startup programs
+- Networking
+- Innovation support
+
+### DTBi
+Website: https://dtbi.or.tz
+
+A technology and business incubator helping startups grow.
+
+**Features:**
+- Incubation
+- Training
+- Mentorship
+- Business support
+
+### Anza Entrepreneurs
+Website: https://anza.co.com
+
+Helps entrepreneurs and startups build and grow their businesses.
+
+**Features:**
+- Training
+- Coaching
+- Networking
+- Startup support
 
 ## Jobs
 
